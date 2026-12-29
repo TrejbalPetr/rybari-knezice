@@ -11,7 +11,7 @@ slidy:
     odkaz: /rad
   - obrazek: /images/stranky/domu/slidy/2/obrazek.jpg
     nadpis: Povedl se vám úlovek?
-    text: Pošlete nám fotku a míry. Rádi ji ukážeme ostatním.
+    text: Pošlete nám fotku a míry. Rádi ho ukážeme ostatním.
     tlacitko: Poslat úlovek
     odkaz: /formular
 aktualityNadpis: Aktuality
@@ -25,11 +25,11 @@ klubText: >-
   MO ČRS Kněžice. Hospodaří na Oseckém rybníku a na dalších šesti menších
   vodních plochách v obci Kněžice.
 cisla:
-  - hodnota: "2008"
+  - hodnota: '2008'
     popis: rok založení
-  - hodnota: "31"
+  - hodnota: '31'
     popis: stálých členů
-  - hodnota: "7"
+  - hodnota: '7'
     popis: vodních ploch
   - hodnota: 5 ha
     popis: Osecký rybník
