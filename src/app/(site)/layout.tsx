@@ -2,6 +2,8 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { getSettings } from "@/lib/content";
 
+export const revalidate = 3600; // rok v patičce se přepne sám
+
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
   const { menu, nazev } = await getSettings();
   return (

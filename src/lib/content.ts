@@ -51,7 +51,7 @@ export const getCatches = cache(async () =>
 );
 export type Catch = Awaited<ReturnType<typeof getCatches>>[number];
 
-const pragueToday = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Prague" });
+export const pragueToday = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Prague" });
 
 /** Akce rozdělené na budoucí (od nejbližší) a proběhlé (od poslední). */
 export const getEvents = cache(async () => {

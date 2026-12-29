@@ -24,13 +24,13 @@ export default function Hero({ slides }: { slides: Slide[] }) {
       <ul
         ref={track}
         onScroll={(e) => setActive(Math.round(e.currentTarget.scrollLeft / step()))}
-        className="slides flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth md:px-[max(20px,calc((100vw-1200px)/2))] motion-reduce:scroll-auto"
+        className="slides flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth md:px-[max(8vw,calc((100vw-1200px)/2))] motion-reduce:scroll-auto"
       >
         {slides.map((s, i) => {
           const Heading = i === 0 ? "h1" : "h2";
           return (
-            <li key={i} inert={i !== active} aria-label={`${i + 1} z ${slides.length}`} className={`relative isolate flex h-[min(74svh,560px)] w-full max-w-[1200px] shrink-0 snap-center items-end overflow-hidden rounded-br-[56px] transition-opacity duration-500 md:rounded-br-[80px] ${i === active ? "" : "md:opacity-45"}`}>
-              {s.obrazek && <Image src={s.obrazek} alt="" fill preload={i === 0} sizes="(min-width: 1240px) 1200px, 100vw" className="-z-20 object-cover" />}
+            <li key={i} inert={i !== active} aria-label={`${i + 1} z ${slides.length}`} className={`relative isolate flex h-[min(74svh,560px)] w-full shrink-0 md:w-[min(1200px,84vw)] snap-center items-end overflow-hidden rounded-br-[56px] transition-opacity duration-500 md:rounded-br-[80px] ${i === active ? "" : "md:opacity-45"}`}>
+              {s.obrazek && <Image src={s.obrazek} alt="" fill preload={i === 0} sizes="(min-width: 1430px) 1200px, (min-width: 768px) 84vw, 100vw" className="-z-20 object-cover" />}
               <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#001f1f]/90 via-[#001f1f]/35 to-transparent" />
               <div className="max-w-3xl p-6 pb-10 text-white md:p-12">
                 <Heading className="text-[2.1rem] md:text-[3.4rem]">{s.nadpis}</Heading>

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { formatRange } from "@/lib/format";
 
@@ -17,7 +17,7 @@ function Month({ year, month, booked, events, today }: { year: number; month: nu
   const offset = (new Date(Date.UTC(year, month, 1)).getUTCDay() + 6) % 7; // týden začíná pondělím
   return (
     <li className="w-[86%] shrink-0 snap-center rounded-br-[28px] border border-line p-4 sm:w-auto">
-      <h3 className="mb-3 text-lg">{MONTHS[month]}</h3>
+      <h3 className="mb-3 text-lg">{MONTHS[month]} {year}</h3>
       <div className="grid grid-cols-7 gap-1 text-center text-[0.95rem]">
         {DAYS.map((d) => <span key={d} aria-hidden className="pb-1 text-sm text-muted">{d}</span>)}
         {Array.from({ length: count }, (_, i) => {
@@ -53,32 +53,35 @@ function PeriodList({ title, items, empty }: { title: string; items: Period[]; e
   );
 }
 
-/** Roční kalendář chalupy. Na mobilu se měsíce posouvají do strany. */
+/** Kalendář chalupy: 12 měsíců od aktuálního. Na mobilu se měsíce posouvají do strany. */
 export default function Occupancy({ booked, events, today }: { booked: Period[]; events: Period[]; today: string }) {
-  const thisYear = Number(today.slice(0, 4));
-  const [year, setYear] = useState(thisYear);
+  const [page, setPage] = useState(0);
   const months = useRef<HTMLUListElement>(null);
 
-  // Mobil: začni u aktuálního měsíce
-  useEffect(() => {
-    const ul = months.current;
-    const li = ul?.children[year === thisYear ? Number(today.slice(5, 7)) - 1 : 0] as HTMLElement | undefined;
-    if (ul && li && ul.scrollWidth > ul.clientWidth) ul.scrollLeft = li.offsetLeft - (ul.clientWidth - li.clientWidth) / 2;
-  }, [year, thisYear, today]);
+  const now = Number(today.slice(0, 4)) * 12 + Number(today.slice(5, 7)) - 1; // pořadí měsíce od roku 0
+  const start = now + page * 12;
+  const at = (n: number) => ({ year: Math.floor(n / 12), month: n % 12 });
+  const name = (n: number) => `${MONTHS[at(n).month]} ${at(n).year}`;
+  const from = iso(at(start).year, at(start).month, 1);
+  const to = iso(at(start + 11).year, at(start + 11).month, 31);
 
-  const years = [...booked, ...events].flatMap((p) => [Number(p.from.slice(0, 4)), Number(p.to.slice(0, 4))]);
-  const min = Math.min(thisYear, ...years);
-  const max = Math.max(thisYear + 1, ...years);
-  const inYear = (p: Period) => p.from <= `${year}-12-31` && p.to >= `${year}-01-01`;
-  const arrow = "grid size-11 cursor-pointer place-items-center rounded-full bg-accent text-ink transition-colors hover:bg-[#2fd6c5] disabled:cursor-default disabled:bg-[#cbd8d9] disabled:text-[#5f7578]";
+  const all = [...booked, ...events];
+  const hasOlder = all.some((p) => p.from < from);
+  const hasNewer = page < 1 || all.some((p) => p.to > to);
+  const inRange = (p: Period) => p.from <= to && p.to >= from;
+  const go = (step: number) => {
+    setPage(page + step);
+    months.current?.scrollTo({ left: 0 });
+  };
+  const arrow = "grid size-11 shrink-0 cursor-pointer place-items-center rounded-full bg-accent text-ink transition-colors hover:bg-[#2fd6c5] disabled:cursor-default disabled:bg-[#cbd8d9] disabled:text-[#5f7578]";
 
   return (
     <div>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-x-8 gap-y-4">
         <div className="flex items-center gap-4">
-          <button type="button" className={arrow} aria-label="Předchozí rok" disabled={year <= min} onClick={() => setYear(year - 1)}><ArrowLeft size={20} /></button>
-          <p aria-live="polite" className="wide text-2xl">{year}</p>
-          <button type="button" className={arrow} aria-label="Další rok" disabled={year >= max} onClick={() => setYear(year + 1)}><ArrowRight size={20} /></button>
+          <button type="button" className={arrow} aria-label="Předchozích 12 měsíců" disabled={!hasOlder} onClick={() => go(-1)}><ArrowLeft size={20} /></button>
+          <p aria-live="polite" className="wide text-lg sm:text-xl">{name(start)} – {name(start + 11).toLowerCase()}</p>
+          <button type="button" className={arrow} aria-label="Dalších 12 měsíců" disabled={!hasNewer} onClick={() => go(1)}><ArrowRight size={20} /></button>
         </div>
         <ul className="flex flex-wrap gap-x-6 gap-y-2">
           <li className="flex items-center gap-2"><span aria-hidden className="size-5 rounded-[4px] bg-deep" />Chalupa obsazena</li>
@@ -87,11 +90,11 @@ export default function Occupancy({ booked, events, today }: { booked: Period[];
         </ul>
       </div>
       <ul ref={months} className="slides relative -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-4">
-        {MONTHS.map((_, m) => <Month key={m} year={year} month={m} booked={booked} events={events} today={today} />)}
+        {Array.from({ length: 12 }, (_, i) => <Month key={start + i} {...at(start + i)} booked={booked} events={events} today={today} />)}
       </ul>
       <div className="mt-10 grid gap-10 md:grid-cols-2">
-        <PeriodList title={`Chalupa obsazena ${year}`} items={booked.filter(inYear)} empty="Zatím žádná rezervace." />
-        <PeriodList title={`Závody a jiné akce ${year}`} items={events.filter(inYear)} empty="Zatím žádná akce." />
+        <PeriodList title="Chalupa obsazena" items={booked.filter(inRange)} empty="V tomto období zatím žádná rezervace." />
+        <PeriodList title="Závody a jiné akce" items={events.filter(inRange)} empty="V tomto období zatím žádná akce." />
       </div>
     </div>
   );

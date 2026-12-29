@@ -20,7 +20,7 @@ export function CatchSize({ item: c, className }: { item: Catch; className: stri
   if (values.every(([n]) => n === null)) return null;
   return (
     <p className={`wide flex flex-wrap items-baseline gap-x-6 ${className}`}>
-      {values.map(([n, unit]) => n !== null && <span key={unit}>{formatNumber(n)}<span className="ml-1.5 text-xl text-accent">{unit}</span></span>)}
+      {values.map(([n, unit]) => n !== null && <span key={unit}>{formatNumber(n)}{"\u00a0"}<span className="text-xl text-accent">{unit}</span></span>)}
     </p>
   );
 }

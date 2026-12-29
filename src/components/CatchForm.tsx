@@ -70,12 +70,12 @@ export default function CatchForm({ consent, thanks }: { consent: string; thanks
     <form onSubmit={submit} className="grid max-w-3xl gap-10">
       <fieldset className="grid gap-5 sm:grid-cols-2">
         <legend className="wide mb-5 text-xl">Úlovek</legend>
-        <Field label="Druh ryby" name="species" maxLength={100} placeholder="Kapr obecný" />
+        <Field label="Druh ryby" name="species" maxLength={100} placeholder="např. Kapr obecný" />
         <Field label="Datum úlovku" name="date" type="date" />
         <Field label="Míra (cm)" name="length" type="number" min={1} max={400} step="0.1" inputMode="decimal" />
         <Field label="Váha (kg)" name="weight" type="number" min={0.01} max={200} step="0.01" inputMode="decimal" />
-        <Field label="Způsob lovu" name="method" maxLength={100} placeholder="Položená" />
-        <Field label="Nástraha" name="bait" maxLength={100} placeholder="Kukuřice" />
+        <Field label="Způsob lovu" name="method" maxLength={100} placeholder="např. Položená" />
+        <Field label="Nástraha" name="bait" maxLength={100} placeholder="např. Kukuřice" />
         <div className="sm:col-span-2"><Field label="Fotka" name="photo" type="file" accept="image/*" /></div>
         <label className="block sm:col-span-2">
           <span className="mb-1.5 block font-semibold">Poznámka</span>

@@ -1,7 +1,7 @@
 ---
 title: 🎣 Spouštíme nový web!
 status: Online
-date: 2026-01-01
+date: 2027-01-01
 excerpt: >-
   S velkou radostí vám představujeme zbrusu nové webové stránky Klubu
   sportovních rybářů Kněžice.

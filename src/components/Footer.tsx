@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Logo from "./Logo";
 import SmartLink from "./SmartLink";
-import { getContact, getSettings } from "@/lib/content";
+import { getContact, getSettings, pragueToday } from "@/lib/content";
 import { telHref } from "@/lib/format";
 
 export default async function Footer() {
@@ -33,7 +33,7 @@ export default async function Footer() {
       </div>
       <div className="border-t border-white/20">
         <div className="wrap flex flex-wrap justify-between gap-x-8 gap-y-2 py-5 text-[0.95rem] text-[#b5cfcf]">
-          <p>© {new Date().getFullYear()} {s.paticka}</p>
+          <p>© {pragueToday().slice(0, 4)} {s.paticka}</p>
           <p className="flex flex-wrap gap-x-6 gap-y-1">
             <Link href="/zasady" className={a}>Ochrana osobních údajů</Link>
             <Link href="/podminky" className={a}>Podmínky používání</Link>

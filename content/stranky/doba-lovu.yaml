@@ -2,12 +2,12 @@ mesice:
   leden: Lov není povolen
   unor: Lov není povolen
   brezen: Lov není povolen
-  duben: 5.00–22.00
-  kveten: 4.00–24.00
+  duben: '5:00–22:00'
+  kveten: '4:00–24:00'
   cerven: Non stop
   cervenec: Non stop
   srpen: Non stop
   zari: Non stop
-  rijen: 5.00–22.00
-  listopad: 5.00–22.00
-  prosinec: 5.00–22.00
+  rijen: '5:00–22:00'
+  listopad: '5:00–22:00'
+  prosinec: '5:00–22:00'
