@@ -13,7 +13,7 @@ function csp(admin: boolean) {
     `style-src 'self' 'unsafe-inline'${admin ? " https://fonts.googleapis.com" : ""}`,
     `font-src 'self'${admin ? " https://fonts.gstatic.com" : ""}`,
     `img-src 'self' data: blob:${admin ? " https://avatars.githubusercontent.com https://raw.githubusercontent.com" : ""}`,
-    `connect-src 'self'${admin ? " https://api.github.com" : ""}${dev ? " ws:" : ""}`,
+    `connect-src 'self'${admin ? " https://api.github.com https://raw.githubusercontent.com" : ""}${dev ? " ws:" : ""}`,
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",
