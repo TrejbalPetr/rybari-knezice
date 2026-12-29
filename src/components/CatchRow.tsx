@@ -27,7 +27,7 @@ export default function CatchRow({ catches, invite }: { catches: Catch[]; invite
             <Camera aria-hidden size={40} strokeWidth={1.5} className="text-deep" />
             <span>
               <span className="wide block text-xl">{invite}</span>
-              <span className="link mt-3 inline-flex items-center gap-2">Pošlete nám ho <ArrowRight size={18} aria-hidden /></span>
+              <span className="link mt-3 inline-flex items-center gap-2">Pochlubte se! <ArrowRight size={18} aria-hidden /></span>
             </span>
           </Link>
         </li>}

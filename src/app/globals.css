@@ -42,6 +42,10 @@ h1, h2, h3, .wide { font-stretch: 116%; font-weight: 700; line-height: 1.15; let
 .prose img { border-radius: 0 0 48px 0; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 1rem; }
 .prose th, .prose td { text-align: left; padding: .7rem .9rem; border-bottom: 1px solid var(--color-line); overflow-wrap: normal; vertical-align: top; }
+@media (max-width: 480px) {
+  .prose table { font-size: .9rem; }
+  .prose th, .prose td { padding: .6rem .4rem; }
+}
 .prose th { background: var(--color-band); font-weight: 700; }
 
 /* Název v rozích hledáčku */

@@ -8,7 +8,7 @@ export default function Document({ title, subtitle, body }: { title: string; sub
   return (
     <>
       <PageHeader title={title} intro={subtitle} />
-      <div className="wrap grid gap-10 py-12 lg:grid-cols-[290px_1fr] lg:gap-16 lg:py-16">
+      <div className="wrap grid grid-cols-[minmax(0,1fr)] gap-10 py-12 lg:grid-cols-[290px_minmax(0,1fr)] lg:gap-16 lg:py-16">
         <nav aria-label="Obsah stránky" className="no-print lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:self-start lg:overflow-y-auto">
           <ul className="border-l-[3px] border-line">
             {headings.map((h) => (
