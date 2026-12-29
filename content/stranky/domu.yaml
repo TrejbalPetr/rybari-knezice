@@ -1,0 +1,37 @@
+slidy:
+  - obrazek: /images/stranky/domu/slidy/0/obrazek.jpg
+    nadpis: Klub sportovních rybářů Kněžice
+    text: Sportovní rybolov na Oseckém rybníku od roku 2008.
+    tlacitko: Poznejte klub
+    odkaz: /o-klubu
+  - obrazek: /images/stranky/domu/slidy/1/obrazek.jpg
+    nadpis: Než vyrazíte k vodě
+    text: Doba lovu, povolené způsoby, míry ryb a povinné náčiní na jednom místě.
+    tlacitko: Rybářský řád
+    odkaz: /rad
+  - obrazek: /images/stranky/domu/slidy/2/obrazek.jpg
+    nadpis: Povedl se vám úlovek?
+    text: Pošlete nám fotku a míry. Rádi ji ukážeme ostatním.
+    tlacitko: Poslat úlovek
+    odkaz: /formular
+aktualityNadpis: Aktuality
+dnesNadpis: Dnes u vody
+akceNadpis: Nejbližší akce
+ulovkyNadpis: Úlovky v našich vodách
+ulovkyVyzva: Chytili jste u nás také něco pěkného?
+klubNadpis: O klubu
+klubText: >-
+  Klub vznikl v první polovině roku 2008 jako pokračující organizace po zaniklé
+  MO ČRS Kněžice. Hospodaří na Oseckém rybníku a na dalších šesti menších
+  vodních plochách v obci Kněžice.
+cisla:
+  - hodnota: "2008"
+    popis: rok založení
+  - hodnota: "31"
+    popis: stálých členů
+  - hodnota: "7"
+    popis: vodních ploch
+  - hodnota: 5 ha
+    popis: Osecký rybník
+dotazyNadpis: Časté dotazy
+kontaktNadpis: Ozvěte se nám

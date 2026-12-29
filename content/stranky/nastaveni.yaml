@@ -1,0 +1,20 @@
+nazev: Klub sportovních rybářů Kněžice
+popis: Oficiální stránky Klubu sportovních rybářů Kněžice. Aktuality, akce, úlovky a místní rybářský řád pro Osecký rybník.
+ogObrazek: /images/stranky/nastaveni/ogObrazek.jpg
+menu:
+  - text: Aktuality
+    odkaz: /aktuality
+  - text: Akce
+    odkaz: /akce
+  - text: Úlovky
+    odkaz: /ulovky
+  - text: Rybářský řád
+    odkaz: /rad
+  - text: O klubu
+    odkaz: /o-klubu
+  - text: Pro členy
+    odkaz: /procleny
+  - text: Kontakt
+    odkaz: /kontakt
+paticka: Oficiální stránky Klubu sportovních rybářů Kněžice
+socialniSite: []

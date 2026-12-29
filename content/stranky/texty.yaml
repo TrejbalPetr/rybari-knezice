@@ -1,0 +1,25 @@
+aktuality:
+  nadpis: Aktuality
+  uvod: Organizujeme nebo se podílíme na mnoha akcích, přečtěte si o nich více.
+akce:
+  nadpis: Akce
+  uvod: ""
+  prazdno: Termíny na novou sezónu připravujeme.
+  archiv: Proběhlé akce
+ulovky:
+  nadpis: Úlovky
+  uvod: Ryby, které se podařilo zdolat v našich vodách.
+proCleny:
+  nadpis: Pro členy
+  uvod: Obecné informace pro členy klubu.
+  prazdno: Zatím tu nic není. S dotazy se obracejte na výbor klubu.
+formular:
+  nadpis: Pochlubte se úlovkem
+  uvod: Stačí druh ryby nebo fotka, ostatní údaje jsou dobrovolné. Úlovek na web přidáme ručně, jakmile ho projdeme.
+  souhlas: >-
+    Souhlasím, aby klub na svém webu zveřejnil zaslanou fotku, údaje o úlovku a
+    uvedené jméno nebo přezdívku. Souhlas můžu kdykoliv odvolat.
+  dekujeme: Děkujeme, úlovek jsme dostali. Petrův zdar!
+kontakt:
+  nadpis: Kontakt
+  uvod: Zavolejte nebo napište. Ohledně pronájmu rybníka se obracejte na předsedu klubu.

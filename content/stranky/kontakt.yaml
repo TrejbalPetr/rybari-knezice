@@ -1,0 +1,24 @@
+adresa: Kněžice 202
+mesto: 289 02 Kněžice, okres Nymburk
+telefon: +420 724 150 703
+email: rybari.knezice@seznam.cz
+mapa: https://mapy.com/s/mupovosazu
+spolek:
+  nazev: Klub sportovních rybářů Kněžice
+  forma: spolek
+  ico: "22734295"
+  zapis: Spolkový rejstřík vedený Městským soudem v Praze, sp. zn. L 19054
+  vznik: 27. 5. 2008
+  datovaSchranka: ""
+  ucet: ""
+vybor:
+  - funkce: Předseda klubu
+    jmeno: Petr Trejbal
+  - funkce: Místopředseda klubu
+    jmeno: Oldřich Donát
+  - funkce: Hospodář
+    jmeno: Jiří Kubín
+  - funkce: Pokladník
+    jmeno: Luboš Zdeněk
+  - funkce: Člen výboru
+    jmeno: Pavel Trejbal
