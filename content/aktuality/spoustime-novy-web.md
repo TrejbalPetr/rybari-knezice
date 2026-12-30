@@ -1,33 +1,29 @@
 ---
-title: 🎣 Spouštíme nový web!
+title: Spouštíme nový web!
 status: Online
 date: 2027-01-01
 excerpt: >-
-  S velkou radostí vám představujeme zbrusu nové webové stránky Klubu
-  sportovních rybářů Kněžice.
+  Klub má nové webové stránky. Najdete na nich rybářský řád, termíny akcí,
+  úlovky a informace pro členy.
 coverImage: /images/aktuality/spoustime-novy-web/coverImage.png
 galerie: []
 soubory: []
 ---
-Dnes otevíráme novou digitální kapitolu našeho klubu. S velkou radostí vám představujeme zbrusu nové webové stránky Klubu sportovních rybářů Kněžice, které vznikly s jediným cílem – usnadnit přístup k informacím všem našim členům i návštěvníkům.
+Nový web jsme připravili hlavně kvůli tomu, aby důležité informace byly na jednom místě a daly se snadno najít i v mobilu přímo u vody.
 
-### Moderní zázemí pro tradiční koníček
+## Co tu najdete
 
-Rybaření je pro nás spojením s přírodou a klidem, ale věříme, že informace o něm by měly být dostupné moderním a rychlým způsobem. Nový web jsme proto navrhli tak, aby byl maximálně přehledný, čistý a snadno ovladatelný i z mobilního telefonu přímo od vody.
+* **Rybářský řád:** doba lovu, míry ryb, povolené způsoby lovu a ceny povolenek.
+* **Akce:** termíny závodů a dny, kdy je rybník uzavřený.
+* **Úlovky:** ryby z našich vod. Pochlubit se můžete i vy přes formulář.
+* **Pro členy:** povolenky, pronájem chalupy a kalendář její obsazenosti.
 
-### Co na novém webu najdete?
+## Nové logo
 
-* **Aktuální zpravodajství:** Veškeré důležité termíny, výsledky závodů a novinky z dění v klubu.
-* **Dokumenty a informace:** Rybářský řád, úlovky, informace pro členy klubu a informace o povolenkách máte nyní k dispozici kdykoliv a kdekoliv.
+Spolu s webem máme i nové logo: písmeno K s rybářským háčkem. Postupně ho začneme používat i na dalších klubových materiálech.
 
-### Nová vizuální identita: Háček s písmenem „K“
+Pokud na webu něco nenajdete nebo narazíte na chybu, napište nám na rybari.knezice\@seznam.cz.
 
-Spolu s novým webem hrdě představujeme i naše nové logo. Tento nový, minimalistický znak nás bude reprezentovat nejen zde na webu, ale postupně i na všech klubových materiálech.
+Petrův zdar!
 
-### Čistý design v barvách vody
-
-Při návrhu webu jsme se drželi palety, kterou definuje právě naše nové logo – kombinace stříbrné, černé a výrazné tyrkysové. Tyto barvy nejen působí profesionálně, ale zároveň odkazují na čistotu vody a dynamiku sportovního rybolovu. Chtěli jsme, aby web nepůsobil přeplácaně a vy jste vždy našli to, co hledáte, během pár vteřin.
-
-Věříme, že se vám nový web i logo budou líbit a stránky se stanou vaším každodenním pomocníkem při plánování výprav k vodě. Budeme rádi, když nám dáte vědět, jak se vám v novém prostředí orientuje.
-
-**Petrův zdar! Výbor KSR Kněžice**
+Výbor klubu
