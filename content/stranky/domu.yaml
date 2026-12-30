@@ -10,7 +10,7 @@ slidy:
     tlacitko: Rybářský řád
     odkaz: /rad
   - obrazek: /images/stranky/domu/slidy/2/obrazek.jpg
-    nadpis: Povedl se vám úlovek?
+    nadpis: Chytili jste u nás nějaký pěkný úlovek?
     text: Pošlete nám fotku a míry. Rádi ho ukážeme ostatním.
     tlacitko: Poslat úlovek
     odkaz: /formular
@@ -29,7 +29,7 @@ cisla:
     popis: rok založení
   - hodnota: '31'
     popis: stálých členů
-  - hodnota: '7'
+  - hodnota: '8'
     popis: vodních ploch
   - hodnota: 5 ha
     popis: Osecký rybník
