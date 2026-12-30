@@ -2,21 +2,17 @@
 title: MÍSTNÍ RYBÁŘSKÝ ŘÁD
 subtitle: Platný pro Rok 2026 k provozování lovu ryb na rybníku NOVÝ
 ---
-1. ## Obecné zásady a chování při lovu
+## 1. Obecné zásady a chování při lovu
 
 Rybář je při pobytu u rybníka povinen zachovávat pořádek a maximálně šetrně a ohleduplně se chovat k přírodě. Po ukončení chytání ryb je chytající povinen uklidit místo rybolovu a okolí. Případné odpadky musí shromáždit v soudržném obalu a dopravit do obvyklých odpadových nádob. Toto ustanovení bude předmětem kontroly a jeho porušení bude posuzováno dle zákona 238/91 Sb. jako založení černé skládky s postihy dle zákona 200/90 Sb. (pokuta ve výši až 50 000 Kč atd.) Porušiteli tohoto ustanovení nebude Klubem sportovních rybářů Kněžice v budoucnu vydána povolenka k lovu ryb. Rybolov nelze provádět z míst označených cedulemi ZÁKAZ LOVU RYB. Mládež do 15 let smí lovit v doprovodu a za dohledu osoby starší 18 let. S ulovenými rybami je rybář povinen zacházet šetrně a dle rybářské etiky, zejména je nepoškozovat vláčením po břehu, násilným vyprošťováním zaseknutých háčků a trýznit ponecháváním živých na suchu. Zakazuje se škrábání a kuchání ryb v katastru rybníka. Je též zakázáno stanování, táboření přes noc a rozdělávání ohňů ve výtopě rybníka. Majitel povolenky ručí za případné škody vzniklé jeho jednáním na stanovišti, vodním díle, na březích a zařízení. Při výkonu rybolovu je nutné, aby lovící dodržovali mezi sebou vzdálenost nejméně 3 metry, při lovu přívlačí 20 m, pokud se nedohodnou na menší. Místo lovu nesmí být žádným způsobem vyhrazováno.
 
 **JE DOPORUČENO POUŽÍVAT PŘI LOVU PODLOŽKY POD RYBY**
 
-
-
-2. ## Doba lovu
+## 2. Doba lovu
 
 Sportovní rybolov je povolen osobám, které se prokáží platnou povolenkou vydanou Klubem sportovních rybářů Kněžice od 1.4. do 31.12. V jednotlivých měsících je doba lovu upravena následovně. V měsíci duben, říjen, listopad, prosinec od 5:00 do 22:00 hod. V měsíci květen od 4:00 do 24:00 hod. V měsíci červen, červenec, srpen, září NON STOP.
 
-
-
-3. ## Rybářské nářadí, zbůsoby lovu, nástrahy
+## 3. Rybářské nářadí, zbůsoby lovu, nástrahy
 
 a) Lov ryb smí být prováděn jen způsobem odpovídajícím zásadám řádného výkonu rybářského práva, ochrany ryb a ostatních vodních živočichů.
 
@@ -66,9 +62,7 @@ h) Během lovu musí mít rybář nastražené pruty v účinném dosahu.
 
 2\) Pokud lovící přechovává ulovenou rybu živou, musí ji mít ve vodě ve vlastním vezírku, ryba umístěná ve vezírku je považována za rybu si ponechanou tím končí denní lov.
 
-
-
-4. ## Míra, počet, evidence úlovků - pouze pro členy klubu
+## 4. Míra, počet, evidence úlovků - pouze pro členy klubu
 
 Délka ryby se měří od vrcholu rypce po konec nejdelších paprsků ocasní ploutve.
 
@@ -88,21 +82,15 @@ Délka ryby se měří od vrcholu rypce po konec nejdelších paprsků ocasní p
 
 U Kapra obecného a Amura bílého jsou zároveň stanoveny největší lovné délky a to Kapr obecný 55 cm, Amur bílý 80 cm. Ryby s mírou nad uvedenou toleranci se musí co nejdříve a co nejšetrněji vrátit zpět do vody. U těchto druhů ryb si lze ponechat jednu rybu denně. Tato se zapíše nesmazatelným způsobem do úlovkového lístku ihned po ponechání. U této ryby lovící uvede datum, druh ryby a její délku. Ponechanou rybu již nelze měnit a jejím přisvojením končí denní lov. Počet úlovků ušlechtilých ryb je pro Rok 2026 omezen na 15 ks/člen. Ostatní ryby si lze ponechat v celkovém maximálním denním limitu 3 kg a lovící je zapíše do úlovkového lístku po skončení nebo přerušení lovu před odchodem od vody. Cejn (mimo Cejna perleťového), Karas stříbřitý a Sumec velký se při ulovení nesmí vracet zpět do vody.
 
-
-
-5. ## Místa s vyloučením rybolovu
+## 5. Místa s vyloučením rybolovu
 
 V roce 2026 není místo vyhrazeno.
 
-
-
-6. ## Kontrola a dozor
+## 6. Kontrola a dozor
 
 Kontrola bude prováděna osobami, které se prokáží pověřením Klubu sportovních rybářů Kněžice. Přistihne-li tato stráž lovícího bez platné povolenky nebo při porušování rybářského řádu, má oprávnění lovícímu odebrat povolenku, vykázat jej z místa lovu a uložit blokovou pokutu až do výše 5000 Kč. V případě neuposlechnutí bude postupováno v součinnosti s policií ČR.
 
-
-
-7. ## Povolenky k lovu ryb
+## 7. Povolenky k lovu ryb
 
 Povolenky k lovu ryb je možné zakoupit:
 
@@ -110,9 +98,7 @@ Povolenky k lovu ryb je možné zakoupit:
 
 OSTATNÍ u p. PETRA TREJBALA - KNĚŽICE 202
 
-
-
-8. ## Ceny povolenek a počet úlovků
+## 8. Ceny povolenek a počet úlovků
 
 **POZOR! V ROCE 2026 JE PRO HOSTOVACÍ POVOLENKY ZAVEDEN REŽIM CHYŤ A PUSŤ! VŠECHNY RYBY SE VRACÍ ZPĚT.**
 
@@ -139,9 +125,7 @@ OSTATNÍ u p. PETRA TREJBALA - KNĚŽICE 202
 | 11.9. - 13.9.   | CCAM závody (A. Suchánek)          | Rybník uzavřen |
 | 29.10. - 31.10. | CT Retro závody 48 h (V. Kubový)   | Rybník uzavřen |
 
-
-
-9. ## Kontakt
+## 9. Kontakt
 
 Klub sportovních rybářů Kněžice, Kněžice 202,289 02, tel: 724 150 703
 
