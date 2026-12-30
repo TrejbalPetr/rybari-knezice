@@ -6,9 +6,9 @@ soubory: []
 ---
 Chalupu na západním břehu Oseckého rybníka si mohou pronajmout členové klubu pro soukromé akce.
 
-- vnitřní sezení
-- WC se sprchou
-- možnost přespání v půdních prostorech
-- po domluvě pivní sety a gril
+* vnitřní sezení
+* WC se sprchou
+* možnost přespání v půdních prostorech
+* po domluvě pivní sety a gril
 
-Volné termíny ukazuje [kalendář obsazenosti](/procleny#obsazenost-chalupy). Termín si domluvte s [výborem klubu](/kontakt).
+Volné termíny ukazuje [kalendář obsazenosti](/procleny#obsazenost-chalupy). Termín si domluvte s [předsedou klubu](/kontakt).
