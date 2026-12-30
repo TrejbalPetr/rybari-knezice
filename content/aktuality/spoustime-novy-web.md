@@ -13,12 +13,12 @@ Dnes otevíráme novou digitální kapitolu našeho klubu. S velkou radostí vá
 
 ### Moderní zázemí pro tradiční koníček
 
-Rybářství je pro nás spojením s přírodou a klidem, ale věříme, že informace o něm by měly být dostupné moderním a rychlým způsobem. Nový web jsme proto navrhli tak, aby byl maximálně přehledný, čistý a snadno ovladatelný i z mobilního telefonu přímo od vody.
+Rybaření je pro nás spojením s přírodou a klidem, ale věříme, že informace o něm by měly být dostupné moderním a rychlým způsobem. Nový web jsme proto navrhli tak, aby byl maximálně přehledný, čistý a snadno ovladatelný i z mobilního telefonu přímo od vody.
 
 ### Co na novém webu najdete?
 
-- **Aktuální zpravodajství:** Veškeré důležité termíny, výsledky závodů a novinky z dění v klubu.
-- **Dokumenty a informace:** Rybářský řád, úlovky, informace pro členy klubu a informace o povolenkách máte nyní k dispozici kdykoliv a kdekoliv.
+* **Aktuální zpravodajství:** Veškeré důležité termíny, výsledky závodů a novinky z dění v klubu.
+* **Dokumenty a informace:** Rybářský řád, úlovky, informace pro členy klubu a informace o povolenkách máte nyní k dispozici kdykoliv a kdekoliv.
 
 ### Nová vizuální identita: Háček s písmenem „K“
 
