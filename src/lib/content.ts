@@ -46,8 +46,13 @@ export const getMembersItems = cache(async () => {
   return full.sort(byDateDesc);
 });
 
+/** Smazané číslo ukládá Keystatic jako NaN, na webu ho bereme jako nevyplněné. */
+const measured = (n: number | null) => (n && n > 0 ? n : null);
+
 export const getCatches = cache(async () =>
-  (await c.ulovky.all()).map(({ slug, entry }) => ({ slug, ...entry })).sort(byDateDesc)
+  (await c.ulovky.all())
+    .map(({ slug, entry }) => ({ slug, ...entry, weightKg: measured(entry.weightKg), lengthCm: measured(entry.lengthCm) }))
+    .sort(byDateDesc)
 );
 export type Catch = Awaited<ReturnType<typeof getCatches>>[number];
 
