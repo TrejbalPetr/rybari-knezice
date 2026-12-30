@@ -11,8 +11,10 @@ export default async function Footer() {
     <footer className="border-t-[3px] border-accent bg-night text-white">
       <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.6fr]">
         <div>
-          <Logo className="h-20 w-auto" />
-          <p className="wide mt-4 max-w-[14rem] text-lg leading-tight">{s.nazev}</p>
+          <Link href="/" aria-label={`${s.nazev}, hlavní stránka`} className="inline-block transition-colors hover:text-accent">
+            <Logo className="h-20 w-auto" />
+            <span className="wide mt-4 block max-w-[14rem] text-lg leading-tight">{s.nazev}</span>
+          </Link>
           {s.socialniSite.length > 0 && (
             <ul className="mt-5 flex flex-wrap gap-4">
               {s.socialniSite.map((x) => x.odkaz && <li key={x.odkaz}><SmartLink href={x.odkaz} className={a}>{x.nazev}</SmartLink></li>)}
