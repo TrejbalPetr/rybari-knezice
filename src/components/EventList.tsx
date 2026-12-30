@@ -9,7 +9,7 @@ export default function EventList({ events, past }: { events: ClubEvent[]; past?
         const { day, month } = dayAndMonth(e.date);
         return (
           <li key={e.slug} className="flex items-center gap-5 border-b border-line py-5">
-            <div aria-hidden className={`wide grid size-[72px] shrink-0 place-content-center rounded-br-[22px] text-center leading-none ${past ? "bg-band text-muted" : "bg-accent"}`}>
+            <div aria-hidden className={`wide grid h-[72px] w-[92px] shrink-0 place-content-center rounded-br-[22px] text-center leading-none ${past ? "bg-band text-muted" : "bg-accent"}`}>
               <span className="text-2xl">{day}</span><span className="mt-1 text-sm">{month}</span>
             </div>
             <div className="min-w-0">

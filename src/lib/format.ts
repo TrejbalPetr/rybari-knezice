@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-const MONTHS = ["led", "úno", "bře", "dub", "kvě", "čvn", "čvc", "srp", "zář", "říj", "lis", "pro"];
+const MONTHS = ["leden", "únor", "březen", "duben", "květen", "červen", "červenec", "srpen", "září", "říjen", "listopad", "prosinec"];
 
 const parts = (date: string) => date.split("-").map(Number);
 
