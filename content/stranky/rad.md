@@ -10,7 +10,7 @@ Rybář je při pobytu u rybníka povinen zachovávat pořádek a maximálně š
 
 Sportovní rybolov je povolen osobám, které se prokáží platnou povolenkou vydanou Klubem sportovních rybářů Kněžice od 1. 4. do 31. 12. V jednotlivých měsících je doba lovu upravena následovně. V měsíci duben, říjen, listopad, prosinec od 5:00 do 22:00 hod. V měsíci květen od 4:00 do 24:00 hod. V měsíci červen, červenec, srpen, září NON STOP.
 
-## 3. Rybářské nářadí, zbůsoby lovu, nástrahy
+## 3. Rybářské nářadí, způsoby lovu, nástrahy
 
 a) Lov ryb smí být prováděn jen způsobem odpovídajícím zásadám řádného výkonu rybářského práva, ochrany ryb a ostatních vodních živočichů.
 
