@@ -102,7 +102,7 @@ export default function Hero({ slides }: { slides: Slide[] }) {
           const Heading = clone ? "p" : i === 0 ? "h1" : "h2"; // kopie nesmí přidávat nadpisy
           return (
             <li key={k} inert={clone || i !== active} aria-hidden={clone || undefined} aria-label={clone ? undefined : `${i + 1} z ${n}`} className={`relative isolate flex h-[min(74svh,560px)] w-full shrink-0 snap-center items-end md:w-[min(1200px,84vw)] overflow-hidden rounded-br-[56px] transition-opacity duration-500 md:rounded-br-[80px] ${i === active ? "" : "md:opacity-45"}`}>
-              {s.obrazek && <Image src={s.obrazek} alt="" fill {...(k === 0 ? { preload: true } : { loading: "eager" as const })} sizes="(min-width: 1430px) 1200px, (min-width: 768px) 84vw, 100vw" className="-z-20 object-cover" />}
+              {s.obrazek && <Image src={s.obrazek} alt="" fill {...(k === 0 ? { preload: true } : { loading: "eager" as const, fetchPriority: "low" as const })} sizes="(min-width: 1430px) 1200px, (min-width: 768px) 84vw, 100vw" className="-z-20 object-cover" />}
               <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#001f1f]/90 via-[#001f1f]/35 to-transparent" />
               <div className="max-w-3xl p-6 pb-10 text-white md:p-12">
                 <Heading className="wide text-[2.1rem] md:text-[3.4rem]">{s.nadpis}</Heading>

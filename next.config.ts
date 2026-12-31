@@ -32,6 +32,8 @@ const common = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Méně velikostí = větší šance, že je fotka už připravená z minulé návštěvy
+  images: { deviceSizes: [640, 828, 1200, 1920], imageSizes: [256, 384] },
   // Stránky s akcemi se obnovují i za provozu, potřebují proto obsah po ruce
   outputFileTracingIncludes: { "/**": ["./content/**/*"] },
   async headers() {

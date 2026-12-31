@@ -25,6 +25,7 @@ export function CatchSize({ item: c, className }: { item: Catch; className: stri
   );
 }
 
+// Na telefonu stačí 56vw: displej s trojnásobnou hustotou by jinak stahoval zbytečně velkou fotku
 export default function CatchCard({ item: c, onOpen }: { item: Catch; onOpen: () => void }) {
   const details = catchDetails(c);
   const hasSize = c.weightKg !== null || c.lengthCm !== null;
@@ -32,7 +33,7 @@ export default function CatchCard({ item: c, onOpen }: { item: Catch; onOpen: ()
     <article className="group relative flex h-full flex-col overflow-hidden rounded-br-[52px] bg-gradient-to-b from-night to-deep text-white focus-within:outline-3 focus-within:outline-offset-3 focus-within:outline-deep">
       <div className="relative aspect-[4/3] shrink-0 overflow-hidden">
         {c.photo ? (
-          <Image src={c.photo} alt="" fill sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+          <Image src={c.photo} alt="" fill sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 56vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
         ) : (
           <Fish aria-hidden strokeWidth={1} className="absolute inset-0 m-auto size-24 text-white/35" />
         )}
