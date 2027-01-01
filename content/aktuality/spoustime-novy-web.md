@@ -5,7 +5,7 @@ date: 2027-01-01
 excerpt: >-
   Klub má nové webové stránky. Najdete na nich rybářský řád, termíny akcí,
   úlovky a informace pro členy.
-coverImage: /images/aktuality/spoustime-novy-web/coverImage.jpg
+coverImage: /images/aktuality/spoustime-novy-web/coverImage.png
 galerie: []
 soubory: []
 ---
@@ -22,7 +22,7 @@ Nový web jsme připravili hlavně kvůli tomu, aby důležité informace byly n
 
 Spolu s webem máme i nové logo: písmeno K s rybářským háčkem. Postupně ho začneme používat i na dalších klubových materiálech.
 
-Pokud na webu něco nenajdete nebo narazíte na chybu, napište nám na rybari.knezice\@seznam.cz.
+Pokud na webu něco nenajdete nebo narazíte na chybu, napište nám na [rybari.knezice@seznam.cz](mailto:rybari.knezice@seznam.cz).
 
 Petrův zdar!
 
