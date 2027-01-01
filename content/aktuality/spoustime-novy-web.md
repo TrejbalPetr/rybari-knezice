@@ -5,7 +5,7 @@ date: 2027-01-01
 excerpt: >-
   Klub má nové webové stránky. Najdete na nich rybářský řád, termíny akcí,
   úlovky a informace pro členy.
-coverImage: /images/aktuality/spoustime-novy-web/coverImage.png
+coverImage: /images/aktuality/spoustime-novy-web/coverImage.jpg
 galerie: []
 soubory: []
 ---
