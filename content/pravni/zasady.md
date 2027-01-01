@@ -1,6 +1,6 @@
 ---
 title: Zásady ochrany osobních údajů
-platnost: Platí od 25. prosince 2026
+platnost: Platí od 1. ledna 2027
 ---
 ## Kdo údaje spravuje
 
@@ -31,6 +31,10 @@ Na webu uvádíme jména členů výboru, aby bylo jasné, kdo klub zastupuje. F
 
 Hostingová služba zpracovává technické údaje o návštěvě, hlavně IP adresu a typ prohlížeče, aby se stránka mohla zobrazit. U formuláře a přihlášení do administrace si web IP adresu krátce pamatuje, aby omezil opakované pokusy robotů.
 
+### Měření návštěvnosti
+
+Návštěvnost měříme službou **Vercel Web Analytics**. Nepoužívá cookies a nesleduje vás na jiných webech. Vidíme jen souhrnná čísla, například kolik lidí si otevřelo kterou stránku, z jaké země a z jakého typu zařízení přišli. Opakovanou návštěvu služba rozpozná podle anonymního otisku, který se po 24 hodinách zahodí. Konkrétní osobu z toho nepoznáme. Vychází to z našeho oprávněného zájmu vědět, jestli je web užitečný.
+
 ## Jak dlouho údaje uchováváme
 
 - zveřejněný úlovek do odvolání souhlasu nebo do doby, než ho z webu stáhneme,
@@ -40,7 +44,7 @@ Hostingová služba zpracovává technické údaje o návštěvě, hlavně IP ad
 
 Údaje neprodáváme a nepoužíváme k reklamě. S provozem webu nám pomáhají:
 
-- **Vercel**: hosting webu,
+- **Vercel**: hosting webu a měření návštěvnosti,
 - **Resend**: doručení zprávy z formuláře,
 - **Seznam.cz**: e-mailová schránka, kam zprávy chodí,
 - **GitHub**: úložiště obsahu webu včetně zveřejněných fotek.
@@ -49,7 +53,7 @@ Vercel, Resend a GitHub sídlí v USA. Předávání údajů mimo Evropskou unii
 
 ## Cookies
 
-Web nepoužívá sledovací ani reklamní cookies a neměří návštěvnost, proto tu není cookie lišta. Jedinou technickou cookie dostane správce při přihlášení do administrace.
+Web nepoužívá sledovací ani reklamní cookies a návštěvnost měří bez nich, proto tu není cookie lišta. Jedinou technickou cookie dostane správce při přihlášení do administrace.
 
 ## Vaše práva
 
